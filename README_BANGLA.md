@@ -44,8 +44,8 @@
     * `ui/CameraOcrScreen.kt` — ML Kit ক্যামেরা ও গ্যালারি OCR।
     * `ui/LingamAdminScreen.kt` — পাসওয়ার্ড-সুরক্ষিত My Lingam Dictionary স্ক্রিন।
 
-* **`.github/workflows/build-android-apk.yml` — স্বয়ংক্রিয় Android APK বিল্ড**
-  * GitHub Actions-এ Java 17, Android SDK 35 এবং Gradle 8.9 দিয়ে স্বয়ংক্রিয়ভাবে `app-debug.apk` তৈরি করে।
+* **`.github/workflows/main.yml` — স্বয়ংক্রিয় Android APK বিল্ড**
+  * GitHub Actions-এ Java 17, Android SDK 35 এবং Gradle 8.9 দিয়ে স্বয়ংক্রিয়ভাবে `app-debug.apk` তৈরি করে (একই সাথে `push` এবং `workflow_dispatch` উভয় ইভেন্টে চলে)।
 
 ---
 
@@ -66,13 +66,13 @@
 ### ধাপ ৩: কোডগুলো GitHub-এ আপলোড করুন
 1. নতুন repository পেজে **uploading an existing file** লিংকে ট্যাপ করুন।
 2. **`Garo-Translate-Complete-Source`** ফোল্ডারের **ভেতরের** সব ফাইল ও ফোল্ডার (যেমন: `.github`, `android-app`, `src`, `server`, `shared`, `data`, `public`, `package.json`, `server.ts`, `README_BANGLA.md`) repository-র মূল জায়গায় আপলোড করুন।
-   * **গুরুত্বপূর্ণ:** খেয়াল রাখবেন যেন `.github/workflows/build-android-apk.yml` এবং `android-app/` ফোল্ডারটি অবশ্যই repository-র একদম শুরুতে (root-এ) থাকে।
+   * **গুরুত্বপূর্ণ:** খেয়াল রাখবেন যেন `.github/workflows/main.yml` এবং `android-app/` ফোল্ডারটি অবশ্যই repository-র একদম শুরুতে (root-এ) থাকে।
    * *(টিপস: মোবাইলে Chrome-এ `.github` ফোল্ডার বা সব ফোল্ডার একসাথে সিলেক্ট করতে সমস্যা হলে Chrome-এর ডানদিকের মেনু `⋮` থেকে **Desktop site** চালু করে Drag & Drop বা ফোল্ডার আপলোড ব্যবহার করুন, অথবা ফোনে **Termux** অ্যাপ দিয়ে `git push` করতে পারেন।)*
 3. নিচে **Commit changes** বোতামে চাপুন।
 
 ### ধাপ ৪: স্বয়ংক্রিয়ভাবে Android APK বিল্ড করুন
 1. আপনার GitHub repository-র উপরের ট্যাবে **Actions** এ যান।
-2. বাম পাশে বা তালিকায় **Build Android Debug APK** ওয়ার্কফ্লোটি সিলেক্ট করুন।
+2. বাম পাশে বা তালিকায় **Build Garo Translate Android APK** ওয়ার্কফ্লোটি সিলেক্ট করুন।
 3. **Run workflow** → সবুজ **Run workflow** বোতামে চাপুন (অথবা কোড push করলেই অটো শুরু হয়ে যাবে)।
 
 ### ধাপ ৫: APK ডাউনলোড ও ফোনে ইনস্টল করুন
