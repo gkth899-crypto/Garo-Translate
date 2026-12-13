@@ -1,0 +1,6 @@
+{
+  "name": "Garo Translate",
+  "description": "Multilingual translation for Bengali, Garo (A'chik), Khasi, Lingam, English, Hindi, Assamese, and Nepali with camera OCR, voice translation, offline dictionary, and Lingam language management.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
