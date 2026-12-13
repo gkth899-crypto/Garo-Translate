@@ -66,8 +66,8 @@
 ### ধাপ ৩: কোডগুলো GitHub-এ আপলোড করুন
 1. নতুন repository পেজে **uploading an existing file** লিংকে ট্যাপ করুন।
 2. **`Garo-Translate-Complete-Source`** ফোল্ডারের **ভেতরের** সব ফাইল ও ফোল্ডার (যেমন: `.github`, `android-app`, `src`, `server`, `shared`, `data`, `public`, `package.json`, `server.ts`, `README_BANGLA.md`) repository-র মূল জায়গায় আপলোড করুন।
-   * **গুরুত্বপূর্ণ:** খেয়াল রাখবেন যেন `.github/workflows/main.yml` এবং `android-app/` ফোল্ডারটি অবশ্যই repository-র একদম শুরুতে (root-এ) থাকে।
-   * *(টিপস: মোবাইলে Chrome-এ `.github` ফোল্ডার বা সব ফোল্ডার একসাথে সিলেক্ট করতে সমস্যা হলে Chrome-এর ডানদিকের মেনু `⋮` থেকে **Desktop site** চালু করে Drag & Drop বা ফোল্ডার আপলোড ব্যবহার করুন, অথবা ফোনে **Termux** অ্যাপ দিয়ে `git push` করতে পারেন।)*
+   * **গুরুত্বপূর্ণ:** খেয়াল রাখবেন যেন `android-app/` ফোল্ডার (যার ভেতরে `build.gradle.kts`, `settings.gradle.kts`, `app/` ইত্যাদি আছে) অবশ্যই GitHub repository-তে আপলোড হয়।
+   * **মোবাইল ব্যবহারকারীদের জন্য সহজ উপায়:** ফোনের Chrome-এ অনেকগুলো ফোল্ডার একসাথে সিলেক্ট করতে অসুবিধা হলে, repository-তে সরাসরি **`Garo-Translate-Complete-Source.zip`** ফাইলটি আপলোড করে Commit করুন এবং `.github/workflows/main.yml` ফাইলটি রাখুন — নতুন `main.yml` স্বয়ংক্রিয়ভাবে ZIP ফাইল আনজিপ করে `android-app/build.gradle.kts` খুঁজে APK তৈরি করে দেবে!
 3. নিচে **Commit changes** বোতামে চাপুন।
 
 ### ধাপ ৪: স্বয়ংক্রিয়ভাবে Android APK বিল্ড করুন
