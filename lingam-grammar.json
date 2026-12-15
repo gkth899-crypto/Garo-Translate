@@ -1,0 +1,38 @@
+[
+  {
+    "id": "lgr-word-order-default",
+    "title": "বাক্যের পদক্রম নিয়ম: SVO (Subject + Verb + Object)",
+    "ruleType": "word-order",
+    "bengaliWord": "",
+    "lingamEquivalent": "",
+    "wordCategory": "other",
+    "sentencePosition": "svo",
+    "wordOrderPattern": "SVO",
+    "tense": "any",
+    "exampleBengali": "আমি বাড়িতে আছি",
+    "verifiedLingamExample": "Nga dong ha iing",
+    "notes": "Default Lingam structural word order (SVO). Switch to SOV anytime in Lingam Management without fabricating words.",
+    "status": "verified",
+    "verified": true,
+    "createdAt": "2026-12-13T00:00:00.000Z",
+    "updatedAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "lgr-present-base",
+    "title": "বর্তমান কাল নিয়ম (Present Tense - Base Verb)",
+    "ruleType": "verb-tense",
+    "bengaliWord": "",
+    "lingamEquivalent": "",
+    "wordCategory": "verb",
+    "sentencePosition": "after-verb",
+    "tense": "present",
+    "verbFormRule": "base",
+    "exampleBengali": "আমি বাড়িতে আছি",
+    "verifiedLingamExample": "Nga dong ha iing",
+    "notes": "Present tense uses the verified base verb form unless customized with a prefix, suffix, or particle.",
+    "status": "verified",
+    "verified": true,
+    "createdAt": "2026-12-13T00:00:00.000Z",
+    "updatedAt": "2026-12-13T00:00:00.000Z"
+  }
+]

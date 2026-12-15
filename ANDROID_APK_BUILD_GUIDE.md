@@ -1,13 +1,13 @@
 # Garo Translate — Android APK Build & Source Guide
 
-এই প্রজেক্ট ZIP-এর ভেতরে আপনার সম্পূর্ণ Web/PWA অ্যাপ (React, TypeScript, CSS, HTML, Express API, ৬৬টি ভেরিফায়েড ও ড্রাফট ডিকশনারি এন্ট্রি) এবং সম্পূর্ণ Native Android প্রজেক্ট (`/android-app/`) সংরক্ষিত আছে।
+এই প্রজেক্ট ZIP-এর ভেতরে আপনার সম্পূর্ণ Web/PWA অ্যাপ (React, TypeScript, CSS, HTML, Express API, ৬৭টি ভেরিফায়েড ও ড্রাফট ডিকশনারি এন্ট্রি) এবং সম্পূর্ণ Native Android প্রজেক্ট (`/android-app/`) সংরক্ষিত আছে।
 
 ---
 
 ## ১. ZIP ফাইলের ভেতরে কী কী আছে?
 * `src/` — সম্পূর্ণ React, TypeScript, Tailwind CSS, Translate, Voice, OCR, Dictionary, My Lingam Dictionary, Map, History এবং Favorites কোড
 * `server.ts`, `server/`, `shared/` — Backend Express API, Smart Bengali-to-Lingam Engine, Gemini AI Proxy, Admin PIN & Personal Sync API
-* `data/` — `dictionary.json` (সব ৬৬টি সংরক্ষিত ডিকশনারি এন্ট্রি), `lingam-grammar.json`, `lingam-submissions.json`
+* `data/` — `dictionary.json` (সব ৬৭টি সংরক্ষিত ডিকশনারি এন্ট্রি), `lingam-grammar.json`, `lingam-submissions.json`
 * `android-app/` — সম্পূর্ণ Kotlin ও Jetpack Compose সোর্স কোড, `AndroidManifest.xml`, `build.gradle.kts`, `settings.gradle.kts`, `gradle.properties`, `proguard-rules.pro`, এবং অ্যাপ আইকন (`res/mipmap-*`)
 * `.github/workflows/build-android-apk.yml` — ফ্রি GitHub Actions অটো-বিল্ড স্ক্রিপ্ট
 
